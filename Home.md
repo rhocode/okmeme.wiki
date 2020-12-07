@@ -6,4 +6,5 @@ This wiki will cover the following topics:
 * [Post Design](https://github.com/rhocode/okmeme/wiki/Post-Design)
 * [Admin Design](https://github.com/rhocode/okmeme/wiki/Admin-Design)
 * [Comment Design](https://github.com/rhocode/okmeme/wiki/Comment-Design)
+* [Database Design](https://github.com/rhocode/okmeme/wiki/Database-Design)
 * [Infrastructure](https://github.com/rhocode/okmeme/wiki/Infrastructure)
