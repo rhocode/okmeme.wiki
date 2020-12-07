@@ -3,6 +3,7 @@ The Post data type should contain the following fields (not all will be visible 
 * Title
 * Author
 * Timestamp
+* Post ID - MUST BE UNIQUE!
 * OpenGraph tags
 * Points
 
