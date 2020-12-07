@@ -30,3 +30,17 @@ okmeme strives to solve this problem in the following ways:
 maintainers != contributors
 
 contributors != maintainers
+
+# Semi-anonymous hierarchy
+See the relevant section in Users design for design details.
+
+The concept of semi-anonymous is inspired as an opposite reaction to forums. Closer to the imageboard style of complete anonymity, but still with accountability.
+
+The simplest way to describe it is that in a hierarchy:
+* Users at the **same** level as you **can** see your username and posts. 
+* Users **below** you in the hierarchy **cannot** see your usernames (and sometimes posts). You, however, can see theirs.
+* Users **above** you are all anonymized as the user group **directly above** you **even if there are other tiers higher than the one visible to you**.
+
+With this semi-anonymity, the idea is that you are always above and below someone. The people below you know there are people above them but have no way of telling them apart. The opposite is true, you know that you are below someone but not who they are. In this sense you are essentially anonymous to the people below you. However, you are kept accountable by your peers at the same level, as well as the people above you.
+
+Keeping in mind that "unregistered user/public" is a valid (and the lowest) hierarchy tier, your posts are essentially anonymous until you log in.
