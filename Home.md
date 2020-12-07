@@ -4,4 +4,5 @@ This wiki will cover the following topics:
 * [Philosophy](https://github.com/rhocode/okmeme/wiki/Philosophy)
 * [User Design](https://github.com/rhocode/okmeme/wiki/User-Design)
 * [Post Design](https://github.com/rhocode/okmeme/wiki/Post-Design)
+* [Admin Design](https://github.com/rhocode/okmeme/wiki/Admin-Design)
 * [Infrastructure](https://github.com/rhocode/okmeme/wiki/Infrastructure)
