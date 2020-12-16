@@ -10,3 +10,8 @@ The User data type should contain the following fields:
 * Submitted (array)
 * Commented (array?)
 * Bookmarked (array)
+
+# Wishlist
+* How are we storing this information?
+* What privacy laws do we have to adhere to?
+* If user authentication is done separately (eg. with Firebase) we have to consider separate bandwidth costs. How do we limit reads/writes to the user database? Is there a way to cache it?
