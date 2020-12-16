@@ -2,6 +2,7 @@ Welcome to the okmeme wiki!
 
 # Topics
 * [Philosophy](https://github.com/rhocode/okmeme/wiki/Philosophy)
+* [Roadmap](https://github.com/rhocode/okmeme/wiki/Roadmap)
 * [User Design](https://github.com/rhocode/okmeme/wiki/User-Design)
 * [Post Design](https://github.com/rhocode/okmeme/wiki/Post-Design)
 * [Admin Design](https://github.com/rhocode/okmeme/wiki/Admin-Design)
