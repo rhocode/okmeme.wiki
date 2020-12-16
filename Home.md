@@ -1,6 +1,6 @@
 Welcome to the okmeme wiki!
 
-This wiki will cover the following topics:
+# Topics
 * [Philosophy](https://github.com/rhocode/okmeme/wiki/Philosophy)
 * [User Design](https://github.com/rhocode/okmeme/wiki/User-Design)
 * [Post Design](https://github.com/rhocode/okmeme/wiki/Post-Design)
@@ -8,3 +8,6 @@ This wiki will cover the following topics:
 * [Comment Design](https://github.com/rhocode/okmeme/wiki/Comment-Design)
 * [Database Design](https://github.com/rhocode/okmeme/wiki/Database-Design)
 * [Infrastructure](https://github.com/rhocode/okmeme/wiki/Infrastructure)
+
+# Contributing
+Pull requests are not yet open (we have very little code in place). However, each of the above topics contain a "wishlist/needed" section for things that we need, or things to think about in terms of design. If there's enough demand, we'll open up discussions on GitHub.
