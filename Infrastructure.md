@@ -28,3 +28,7 @@ Draft: View can either be web based (React frontend) or mobile (Native/React Nat
 Proposed strategies:
 * React (for web)
 * React Native (for mobile)
+
+# Wishlist
+* Address any unsure items
+* Bandwidth considerations: lots of read/writes are going to rack up in costs. Is there a way to reduce this? Consider that authentication and actual data can live in different places, and have different read/write rates.
