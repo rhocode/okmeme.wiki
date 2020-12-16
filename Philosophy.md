@@ -31,7 +31,7 @@ maintainers != contributors
 
 contributors != maintainers
 
-# Why should I use okmeme instead of <insert other website here>?
+# Why should I use okmeme instead of \<insert other website here\>?
 The short answer is: you shouldn't.
 
 The long answer is: use it if you want to. A small polling of fellow humans have shown that there is a demand and a need for a niche-focused, publicly (or privately) sharable, well-indexed link aggregation system. Link dump is a better term in this case as it's supposed to act as a scratch pad of sorts. The content linked is **not** necessarily _good_, and that's OK. If you're working on a project and are chatting with someone, and you send them lots of links, well, you're never going to find those links again. That chat app does not have good search, and especially without context, it'll be nearly impossible. So, this adds the context back, with tags. "But doesn't Pinboard have tagging?", you ask. Yes. Yes it does.
