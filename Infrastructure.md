@@ -29,6 +29,12 @@ Proposed strategies:
 * React (for web)
 * React Native (for mobile)
 
+### Scaling
+Draft: Need to account for any number of users while keeping cost down. Utilize some sort of caching mechanism to help with this.
+
+Proposed strategies:
+* CDN cache for unauthenticated users, less aggressive cache for authenticated users (reason: the number of authenticated users should be much lower than the public)
+
 # Wishlist
 * Address any unsure items
 * Bandwidth considerations: lots of read/writes are going to rack up in costs. Is there a way to reduce this? Consider that authentication and actual data can live in different places, and have different read/write rates.
