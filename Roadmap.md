@@ -9,6 +9,7 @@ These are subject to change at any time.
 * Link submission
 * Link tagging
 * User authentication
+* Auto suggest tag based on URL
 
 # Soon™
 * Comment section
