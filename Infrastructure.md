@@ -6,6 +6,7 @@ Draft: preferably some sort of relational database.
 
 Proposed strategies:
 * Not sure - needs key-value but also support relations between objects - eg. posts by user, posts to tag, posts visible to x tier, etc.
+* Supabase? Free tier is pretty good for use
 
 ## Authentication
 Draft: needs to authenticate with standard providers but also keep track of which users are at which tier for displaying posts
