@@ -6,10 +6,12 @@ These are subject to change at any time.
 # MVP
 * Site design finalized
 * Infrastructure in work
+* Basic tiering system implemented
 * Link submission
 * Link tagging
+* Tag categorization
 * User authentication
-* Auto suggest tag based on URL
+* Auto add tag based on URL
 
 # Soon™
 * Comment section
@@ -23,4 +25,5 @@ These are subject to change at any time.
 # Later™
 * Turnkey deployment
 * Mobile apps
+* "Share to" target on mobile
 * API available
